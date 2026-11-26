@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**172** solved · 171 problems · 1 labs · 0 math
+**173** solved · 172 problems · 1 labs · 0 math
 
 ![Coverage](./coverage.svg)
 
@@ -138,6 +138,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Probabilistic Sharpe Ratio Against a Benchmark](https://www.deep-ml.com/problems/2266) | medium | 2026-11-19 | [solution](problems/2266-probabilistic-sharpe-ratio-against-a-benchmark) |
 | [QLoRA: Quantized Low-Rank Adaptation Forward Pass](https://www.deep-ml.com/problems/223) | medium | 2026-09-21 | [solution](problems/0223-qlora-quantized-low-rank-adaptation-forward-pass) |
 | [Quaternion SLERP Interpolation](https://www.deep-ml.com/problems/1212) | medium | 2026-11-11 | [solution](problems/1212-quaternion-slerp-interpolation) |
+| [RAG Prompt Assembly: Cosine Top-k, a Score Floor, Deduplication and a Context Budget](https://www.deep-ml.com/problems/2203) | medium | 2026-11-26 | [solution](problems/2203-rag-prompt-assembly-cosine-top-k-a-score-floor-deduplication-and-a-context-budget) |
 | [Random Sample Greedy Search](https://www.deep-ml.com/problems/638) | medium | 2026-11-19 | [solution](problems/0638-random-sample-greedy-search) |
 | [Rubric-Based LLM Judge Evaluation](https://www.deep-ml.com/problems/317) | medium | 2026-09-20 | [solution](problems/0317-rubric-based-llm-judge-evaluation) |
 | [SGD with Momentum Step](https://www.deep-ml.com/problems/1235) | medium | 2026-10-15 | [solution](problems/1235-sgd-with-momentum-step) |

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-26T20:32:30.249Z",
+  "generated_at": "2026-11-26T20:55:54.987Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -2236,6 +2236,19 @@
       "last_pushed_at": "2026-11-26T20:32:31.214Z",
       "language": "python",
       "lines": 11
+    },
+    "problem:2203": {
+      "kind": "problem",
+      "id": "2203",
+      "title": "RAG Prompt Assembly: Cosine Top-k, a Score Floor, Deduplication and a Context Budget",
+      "difficulty": "medium",
+      "category": "LLM",
+      "url": "https://www.deep-ml.com/problems/2203",
+      "path": "problems/2203-rag-prompt-assembly-cosine-top-k-a-score-floor-deduplication-and-a-context-budget",
+      "first_solved_at": "2026-11-26T20:55:56.071Z",
+      "last_pushed_at": "2026-11-26T20:55:56.071Z",
+      "language": "python",
+      "lines": 52
     }
   }
 }
