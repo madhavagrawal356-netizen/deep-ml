@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T01:05:41.658Z",
+  "generated_at": "2026-12-06T01:12:56.054Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -2262,6 +2262,19 @@
       "last_pushed_at": "2026-12-06T01:05:42.803Z",
       "language": "python",
       "lines": 23
+    },
+    "problem:259": {
+      "kind": "problem",
+      "id": "259",
+      "title": "Implement DBSCAN Clustering Algorithm",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/259",
+      "path": "problems/0259-implement-dbscan-clustering-algorithm",
+      "first_solved_at": "2026-12-06T01:12:57.298Z",
+      "last_pushed_at": "2026-12-06T01:12:57.298Z",
+      "language": "python",
+      "lines": 66
     }
   }
 }
