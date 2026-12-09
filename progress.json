@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T20:43:49.914Z",
+  "generated_at": "2026-12-09T21:06:19.458Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -2301,6 +2301,19 @@
       "last_pushed_at": "2026-12-09T20:43:49.168Z",
       "language": "python",
       "lines": 57
+    },
+    "problem:306": {
+      "kind": "problem",
+      "id": "306",
+      "title": "Implement Soft Voting Classifier",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/306",
+      "path": "problems/0306-implement-soft-voting-classifier",
+      "first_solved_at": "2026-12-09T21:06:19.553Z",
+      "last_pushed_at": "2026-12-09T21:06:19.553Z",
+      "language": "python",
+      "lines": 33
     }
   }
 }
