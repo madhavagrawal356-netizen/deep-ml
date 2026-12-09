@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T21:06:19.458Z",
+  "generated_at": "2026-12-09T21:32:30.409Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -2314,6 +2314,19 @@
       "last_pushed_at": "2026-12-09T21:06:19.553Z",
       "language": "python",
       "lines": 33
+    },
+    "problem:301": {
+      "kind": "problem",
+      "id": "301",
+      "title": "Implement Dollar Bars Sampling",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/301",
+      "path": "problems/0301-implement-dollar-bars-sampling",
+      "first_solved_at": "2026-12-09T21:32:30.513Z",
+      "last_pushed_at": "2026-12-09T21:32:30.513Z",
+      "language": "python",
+      "lines": 42
     }
   }
 }
