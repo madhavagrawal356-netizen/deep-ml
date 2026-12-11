@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**181** solved · 180 problems · 1 labs · 0 math · 0 intuition
+**182** solved · 181 problems · 1 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -183,6 +183,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Pegasos Kernel SVM Implementation](https://www.deep-ml.com/problems/21) | hard | 2026-11-11 | [solution](problems/0021-pegasos-kernel-svm-implementation) |
 | [Positional Encoding Calculator](https://www.deep-ml.com/problems/85) | hard | 2026-10-28 | [solution](problems/0085-positional-encoding-calculator) |
 | [Preference Dataset Collate Function for DPO](https://www.deep-ml.com/problems/1069) | hard | 2026-10-20 | [solution](problems/1069-preference-dataset-collate-function-for-dpo) |
+| [Principal Components Regression and Partial Least Squares](https://www.deep-ml.com/problems/1416) | hard | 2026-12-11 | [solution](problems/1416-principal-components-regression-and-partial-least-squares) |
 | [Purged Walk-Forward Cross-Validation](https://www.deep-ml.com/problems/1351) | hard | 2026-10-29 | [solution](problems/1351-purged-walk-forward-cross-validation) |
 | [REINFORCE with Baseline: Episode Update](https://www.deep-ml.com/problems/481) | hard | 2026-10-31 | [solution](problems/0481-reinforce-with-baseline-episode-update) |
 | [Rotary Position Embeddings (RoPE)](https://www.deep-ml.com/problems/1347) | hard | 2026-11-03 | [solution](problems/1347-rotary-position-embeddings-rope) |
