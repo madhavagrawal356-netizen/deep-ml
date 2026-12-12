@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**183** solved · 181 problems · 1 labs · 0 math · 1 intuition
+**184** solved · 182 problems · 1 labs · 0 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -60,6 +60,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [The Logit Margin and the Precision Cliff](https://www.deep-ml.com/problems/1662) | easy | 2026-10-27 | [solution](problems/1662-the-logit-margin-and-the-precision-cliff) |
 | [A collate_fn for Variable-Length Sequences](https://www.deep-ml.com/problems/1348) | medium | 2026-10-22 | [solution](problems/1348-a-collate-fn-for-variable-length-sequences) |
 | [Adadelta Optimizer](https://www.deep-ml.com/problems/149) | medium | 2026-09-07 | [solution](problems/0149-adadelta-optimizer) |
+| [AdaGrad as a Limit of Adam](https://www.deep-ml.com/problems/2434) | medium | 2026-12-12 | [solution](problems/2434-adagrad-as-a-limit-of-adam) |
 | [Adam Optimizer](https://www.deep-ml.com/problems/87) | medium | 2026-09-07 | [solution](problems/0087-adam-optimizer) |
 | [Adaptive-Rate Fixes: AMSGrad, Yogi and ADOPT](https://www.deep-ml.com/problems/1784) | medium | 2026-11-08 | [solution](problems/1784-adaptive-rate-fixes-amsgrad-yogi-and-adopt) |
 | [Apply a 2D Convolution](https://www.deep-ml.com/problems/1233) | medium | 2026-10-15 | [solution](problems/1233-apply-a-2d-convolution) |

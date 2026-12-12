@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T06:37:58.650Z",
+  "generated_at": "2026-12-12T22:54:06.069Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -2379,6 +2379,19 @@
       "last_pushed_at": "2026-12-12T06:37:57.635Z",
       "language": "python",
       "lines": 9
+    },
+    "problem:2434": {
+      "kind": "problem",
+      "id": "2434",
+      "title": "AdaGrad as a Limit of Adam",
+      "difficulty": "medium",
+      "category": "Optimization",
+      "url": "https://www.deep-ml.com/problems/2434",
+      "path": "problems/2434-adagrad-as-a-limit-of-adam",
+      "first_solved_at": "2026-12-12T22:54:05.941Z",
+      "last_pushed_at": "2026-12-12T22:54:05.941Z",
+      "language": "python",
+      "lines": 40
     }
   }
 }
