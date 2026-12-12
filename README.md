@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**184** solved · 182 problems · 1 labs · 0 math · 1 intuition
+**185** solved · 183 problems · 1 labs · 0 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -101,6 +101,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Implement Dollar Bars Sampling](https://www.deep-ml.com/problems/301) | medium | 2026-12-09 | [solution](problems/0301-implement-dollar-bars-sampling) |
 | [Implement Focal Loss](https://www.deep-ml.com/problems/915) | medium | 2026-10-20 | [solution](problems/0915-implement-focal-loss) |
 | [Implement Gradient Boosting Regressor Step](https://www.deep-ml.com/problems/344) | medium | 2026-10-29 | [solution](problems/0344-implement-gradient-boosting-regressor-step) |
+| [Implement Gradient Descent Variants with MSE Loss](https://www.deep-ml.com/problems/47) | medium | 2026-12-12 | [solution](problems/0047-implement-gradient-descent-variants-with-mse-loss) |
 | [Implement Grid Search](https://www.deep-ml.com/problems/288) | medium | 2026-11-17 | [solution](problems/0288-implement-grid-search) |
 | [Implement GRU Cell](https://www.deep-ml.com/problems/287) | medium | 2026-11-03 | [solution](problems/0287-implement-gru-cell) |
 | [Implement K-Fold Cross-Validation](https://www.deep-ml.com/problems/18) | medium | 2026-12-11 | [solution](problems/0018-implement-k-fold-cross-validation) |
