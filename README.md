@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**185** solved · 183 problems · 1 labs · 0 math · 1 intuition
+**186** solved · 184 problems · 1 labs · 0 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -131,6 +131,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [LoRA: Low-Rank Adaptation Forward Pass](https://www.deep-ml.com/problems/222) | medium | 2026-09-20 | [solution](problems/0222-lora-low-rank-adaptation-forward-pass) |
 | [Math Answer Verification with Equivalence Checking](https://www.deep-ml.com/problems/319) | medium | 2026-09-20 | [solution](problems/0319-math-answer-verification-with-equivalence-checking) |
 | [Matrix Transformation ](https://www.deep-ml.com/problems/7) | medium | 2026-11-26 | [solution](problems/0007-matrix-transformation) |
+| [Mean-Variance Portfolios: Global Minimum Variance, Tangency and the Efficient Frontier](https://www.deep-ml.com/problems/2298) | medium | 2026-12-17 | [solution](problems/2298-mean-variance-portfolios-global-minimum-variance-tangency-and-the-efficient-frontier) |
 | [Memory Complexity: Full Space-Time vs. ST-Factorized Attention](https://www.deep-ml.com/problems/725) | medium | 2026-11-11 | [solution](problems/0725-memory-complexity-full-space-time-vs-st-factorized-attention) |
 | [Merge Multiple DataFrames](https://www.deep-ml.com/problems/1129) | medium | 2026-10-27 | [solution](problems/1129-merge-multiple-dataframes) |
 | [Mixed Precision Training](https://www.deep-ml.com/problems/160) | medium | 2026-12-06 | [solution](problems/0160-mixed-precision-training) |

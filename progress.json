@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T23:15:32.093Z",
+  "generated_at": "2026-12-17T03:44:46.116Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -2405,6 +2405,19 @@
       "last_pushed_at": "2026-12-12T23:15:31.987Z",
       "language": "python",
       "lines": 39
+    },
+    "problem:2298": {
+      "kind": "problem",
+      "id": "2298",
+      "title": "Mean-Variance Portfolios: Global Minimum Variance, Tangency and the Efficient Frontier",
+      "difficulty": "medium",
+      "category": "Financial Engineering",
+      "url": "https://www.deep-ml.com/problems/2298",
+      "path": "problems/2298-mean-variance-portfolios-global-minimum-variance-tangency-and-the-efficient-frontier",
+      "first_solved_at": "2026-12-17T03:44:47.518Z",
+      "last_pushed_at": "2026-12-17T03:44:47.518Z",
+      "language": "python",
+      "lines": 64
     }
   }
 }
