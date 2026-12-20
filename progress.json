@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T01:23:55.441Z",
+  "generated_at": "2026-12-20T01:46:57.495Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -2431,6 +2431,19 @@
       "last_pushed_at": "2026-12-20T01:23:56.450Z",
       "language": "python",
       "lines": 60
+    },
+    "problem:351": {
+      "kind": "problem",
+      "id": "351",
+      "title": "Implement LLE (Locally Linear Embedding)",
+      "difficulty": "hard",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/351",
+      "path": "problems/0351-implement-lle-locally-linear-embedding",
+      "first_solved_at": "2026-12-20T01:46:58.472Z",
+      "last_pushed_at": "2026-12-20T01:46:58.472Z",
+      "language": "python",
+      "lines": 72
     }
   }
 }
